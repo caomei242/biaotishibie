@@ -1,0 +1,18 @@
+.DS_Store
+.build/
+dist/
+.codex_py_logs/
+*.log
+
+# Local secrets and runtime config
+.env
+*.env
+settings.json
+history.json
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Excel working files
+~$*.xlsx
